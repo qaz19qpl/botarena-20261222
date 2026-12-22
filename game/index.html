@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — a replayable duel arena for autonomous bots</title>
+<link rel="stylesheet" href="src/arena-style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="logo"><span class="bot">BOT</span><span class="arena">ARENA</span></div>
+      <p class="tagline">Sealed-bid delivery duels for autonomous bots. Same seed, same bots,
+      same duel — every order replayable, every log hash-verified.</p>
+    </div>
+    <div class="rules-chip">
+      <b>The duel:</b> 30 orders (1–5 units, ceiling 8–28¢), played twice with seats swapped.
+      Each bot starts a playing with <b>24 capacity</b>; fulfilling costs <b>3¢/unit</b>.
+      Hidden integer bid or pass — valid iff <b>cost &lt; bid ≤ ceiling</b> with capacity to spare.
+      Lowest valid bid wins and earns <b>bid − cost</b>; <b>seat 1 wins ties</b>.
+      No valid bid, nobody gets the order. Higher total wins the duel.
+    </div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-screen="arena" class="active">⚔ Arena — live duel</button>
+    <button data-screen="replay">⏪ Replay</button>
+    <button data-screen="leaderboard">🏆 Leaderboard</button>
+    <button data-screen="compare">🔀 Version comparison</button>
+    <button data-screen="developer">&lt;/&gt; Developer</button>
+  </nav>
+  <main id="screen"></main>
+  <footer>BotArena runs fully offline — no network, no accounts, no money. Deterministic engine: seed + bots ⇒ identical duel log.</footer>
+</div>
+<script type="module" src="src/arena-ui.js"></script>
+</body>
+</html>
