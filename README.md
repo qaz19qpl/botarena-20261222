@@ -1,8 +1,8 @@
 # botarena-20261222
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ffb02e)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?ref=mq95vk6b)
-[![repository](https://img.shields.io/badge/GitHub-qaz19qpl%2Fbotarena--20261222-2ee6c8)](https://github.com/qaz19qpl/botarena-20261222)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/qaz19qpl/botarena-20261222/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/qaz19qpl/botarena-20261222/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 **BotArena** — a replayable sealed-bid duel arena for autonomous bots. Two bots fight over
 30 delivery orders (1–5 capacity units each, price ceiling 8–28¢), played twice with seats
